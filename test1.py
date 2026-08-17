@@ -4,3 +4,4 @@ def name():
     print("cryus")
     return()
 name()
+import numpy as np
